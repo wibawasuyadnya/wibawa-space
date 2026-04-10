@@ -1,0 +1,35 @@
+.light {
+  --clr-primary: #ffffff;
+  --clr-secondary: #1f2937;
+  --clr-link: #111827;
+  --clr-body: #374151;
+  --clr-sidebar: #f9fafb;
+  --clr-tertiary: #f9fafb;
+  --clr-text-custom: #6b7280;
+  --clr-border: #e5e7eb;
+  --clr-border-card: #e5e7eb;
+  --clr-gradient: #111827;
+  --clr-gradient-hover: #f9fafb;
+  --clr-gradient-text: #111827;
+  --clr-gradient-text-secondary: #1f2937;
+  --clr-navigation-text: #9ca3af;
+  --clr-button: #111827;
+}
+
+.dark {
+  --clr-primary: #111827;
+  --clr-secondary: #e5e7eb;
+  --clr-link: #f9fafb;
+  --clr-body: #d1d5db;
+  --clr-sidebar: #1f2937;
+  --clr-tertiary: #1f2937;
+  --clr-text-custom: #9ca3af;
+  --clr-border: #374151;
+  --clr-border-card: #374151;
+  --clr-gradient: #e5e7eb;
+  --clr-gradient-hover: #1f2937;
+  --clr-gradient-text: #f9fafb;
+  --clr-gradient-text-secondary: #e5e7eb;
+  --clr-navigation-text: #9ca3af;
+  --clr-button: #374151;
+}
